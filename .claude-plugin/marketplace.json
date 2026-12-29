@@ -1,0 +1,13 @@
+{
+  "name": "voice-summaries-windows",
+  "owner": {
+    "name": "kalex1138-spec"
+  },
+  "plugins": [
+    {
+      "name": "voice-mode",
+      "source": "./voice-mode",
+      "description": "Mode bar for spoken Claude Code summaries (Windows)"
+    }
+  ]
+}

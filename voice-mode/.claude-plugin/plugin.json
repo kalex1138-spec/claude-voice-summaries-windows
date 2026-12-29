@@ -1,0 +1,10 @@
+{
+  "name": "voice-mode",
+  "version": "0.1.0",
+  "description": "Switch spoken turn summaries between Auto, On open and Off, with Play and Stop.",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": {
+    "name": "kalex1138-spec"
+  }
+}
